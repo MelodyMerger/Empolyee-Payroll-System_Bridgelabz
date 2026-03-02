@@ -1,0 +1,136 @@
+body {
+    font-family: Segoe UI;
+    background: #9a4b97;
+    color: white;
+    margin: 0
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #89cceb
+}
+
+.add-form input {
+    padding: 8px;
+    margin: 3px
+}
+
+button {
+    background: #22c55e;
+    border: none;
+    padding: 8px 15px;
+    color: white
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    padding: 20px
+}
+
+.card {
+    background: #4d71ab;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    background: white;
+    color: rgb(64, 166, 218);
+    border-radius: 10px
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: center
+}
+
+.actions a {
+    margin: 5px;
+    padding: 8px;
+    border-radius: 6px;
+    color: white
+}
+
+.edit {
+    background: #3b82f6
+}
+
+.delete {
+    background: #ef4444
+}
+
+.form-box {
+    width: 300px;
+    margin: 80px auto;
+    background: white;
+    color: rgb(78, 182, 200);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 12px;
+}
+
+thead th {
+    color: #6b7280;
+    font-weight: 600;
+    padding-bottom: 10px;
+}
+
+tbody tr {
+    background: white;
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+tbody tr:hover {
+    transform: scale(1.01);
+    box-shadow: 0 10px 20px rgba(147, 97, 221, 0.15);
+}
+
+td {
+    padding: 16px;
+}
+
+input {
+    padding: 12px 16px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    margin-right: 8px;
+}
+
+button {
+    background: var(--accent);
+    color: white;
+    border-radius: 12px;
+    padding: 12px 18px;
+    font-weight: 600;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --bg-main: linear-gradient(135deg, #7b0f7b, #3a0a63);
+    --card-bg: #1f2937;
+    --accent: #22c55e;
+    --danger: #ef4444;
+    --text-light: #f9fafb;
+}
+.high-salary {
+  color: #16a34a;   
+  font-weight: 600;
+}

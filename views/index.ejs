@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Payroll Pro</title>
+<link rel="stylesheet" href="/style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="header">
+<h1>💼 Payroll Dashboard</h1>
+
+<form method="POST" action="/add" class="add-form">
+<input name="name" placeholder="Name" required>
+<input name="department" placeholder="Dept" required>
+<input name="salary" type="number" placeholder="Salary" required>
+<button>Add</button>
+</form>
+</div>
+
+<div class="cards">
+<div class="card">Employees<br><b><%= employees.length %></b></div>
+<div class="card">Total Salary<br><b>₹<%= totalSalary %></b></div>
+<div class="card">Tax<br><b>₹<%= totalTax %></b></div>
+<div class="card">Net<br><b>₹<%= net %></b></div>
+</div>
+<div class="stat-card">
+  👥 Employees
+  <h2><%= employees.length %></h2>
+</div>
+
+<table>
+<tr>
+<th>Name</th>
+<th>Dept</th>
+<th>Salary</th>
+<th>Tax</th>
+<th>Net</th>
+<th>Actions</th>
+
+
+
+</tr>
+
+<% employees.forEach(e=>{ 
+let tax=e.salary*0.12;
+let net=e.salary-tax;
+%>
+
+<tr>
+<td><%=e.name%></td>
+<td><%=e.department%></td>
+<td><%="₹" +e.salary%></td>
+<td>₹<%=tax%></td>
+<td>₹<%=net%></td>
+
+<td class="actions">
+<a class="edit" href="/edit/<%=e.id%>"><i class="fa fa-pen"></i></a>
+<a class="delete" href="/delete/<%=e.id%>"><i class="fa fa-trash"></i></a>
+</td>
+<td>₹<%= e.salary %></td>
+<td class="<%= e.salary > 50000 ? 'high-salary' : 'normal-salary' %>">
+  ₹<%= e.salary %>
+</td>
+
+
+</tr>
+
+<%})%>
+</table>
+
+</body>
+</html>
